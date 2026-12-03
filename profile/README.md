@@ -10,6 +10,8 @@ We are a multidisciplinary team composed of students, professors, and researcher
 
 Our goal is to provide technical, scientific, and personal development through projects, research, competitions, and academic events. Beyond building robots, we aim to encourage creativity, collaboration, and the practical application of knowledge, preparing professionals to face future technological challenges.
 
+Following our first participation in RoboCup@Home in 2025, the challenges we faced, experiences we gained, and lessons we learned drove a process of growth and restructuring within the team. Through collective reflection and decision-making, we renewed our internal organization, development practices, and digital platforms, including GitHub, our website, YouTube, and Instagram. With a focus on continuous improvement, collaboration, knowledge sharing, and the development of our team members, this evolution marks an important milestone in the history of UnipDroidians and is a source of pride for the entire team.
+
 ## Areas of Activity
 
 | Area                                           | Description                                                                                    |
@@ -34,7 +36,7 @@ It represented UnipDroidians in its first RoboCup@Home participation, in the yea
 
 * 🏠 **Competition:** RoboCup@Home / RoboCup Brazil Open — Brazilian Robotics Competition (CBR).
 * 📍 **Location:** Vitória, Espírito Santo, Brazil. [Event information](https://www.robocup.org/events/65).
-* **Result:** The robot did not pass the safety inspection.
+* **Result:** The robot did not receive approval at the safety inspection stage.
 
 📄 [Team Description Paper — UD-H1 | RoboCup Brazil 2025](https://drive.google.com/file/d/11ww-wr2phNZS1RJlTfM-87s0MKFhapgI/view?usp=sharing)
 
@@ -46,7 +48,7 @@ ROSIE is the team’s second-generation service robot. Its modular ROS 2 archite
 
 * 🏠 **Competition:** RoboCup@Home / CBR Petrobras — Robótica 2026.
 * 📍 **Location:** João Pessoa, Paraíba, Brazil.
-* 🥈 **Result:** **2nd place — national runner-up.** [Competition results](https://robocupathome.github.io/robocup-home-redesign/results?id=bo2026).
+* 🥈 **Result:** **2nd place — national runner-up (novice category).** [Competition results](https://robocupathome.github.io/robocup-home-redesign/results?id=bo2026).
 
 📄 [Team Description Paper — Rosie | RoboCup Brazil 2026](https://drive.google.com/file/d/1hCOjBfVXrjtruYtipyfLZrwpiAQb95o5/view?usp=sharing)
 
@@ -130,6 +132,8 @@ Somos uma equipe multidisciplinar formada por estudantes, professores e pesquisa
 
 Nosso objetivo é proporcionar formação técnica, científica e humana por meio de projetos, pesquisas, competições e eventos acadêmicos. Mais do que desenvolver robôs, buscamos estimular a criatividade, a colaboração e a aplicação prática do conhecimento, formando profissionais preparados para enfrentar os desafios tecnológicos do futuro.
 
+Após nossa primeira participação na RoboCup@Home, em 2025, os desafios enfrentados, as experiências vividas e os aprendizados adquiridos impulsionaram um processo de amadurecimento e reestruturação da equipe. A partir de reflexões e decisões coletivas, renovamos nossa organização interna, nossas práticas de desenvolvimento e nossas plataformas digitais, incluindo GitHub, site, YouTube e Instagram. Com foco na melhoria contínua, na colaboração, no compartilhamento do conhecimento e na formação dos nossos integrantes, essa evolução representa um importante marco na trajetória da UnipDroidians e é motivo de orgulho para toda a equipe.
+
 ## Áreas de atuação
 
 | Área                                             | Descrição                                                                                                  |
@@ -154,7 +158,7 @@ Representou a UnipDroidians em sua primeira participação na RoboCup@Home, no a
 
 * 🏠 **Competição:** RoboCup@Home / RoboCup Brazil Open — Competição Brasileira de Robótica (CBR).
 * 📍 **Local:** Vitória, Espírito Santo, Brasil. [Informações do evento](https://www.robocup.org/events/65).
-* **Resultado:** O robô não passou na inspeção de segurança.
+* **Resultado:** O robô não obteve aprovação na etapa de inspeção de segurança.
 
 📄 [Team Description Paper — UD-H1 | RoboCup Brazil 2025](https://drive.google.com/file/d/11ww-wr2phNZS1RJlTfM-87s0MKFhapgI/view?usp=sharing)
 
@@ -166,7 +170,7 @@ A ROSIE é o robô de serviço de segunda geração da equipe. Sua arquitetura m
 
 * 🏠 **Competição:** RoboCup@Home / CBR Petrobras — Robótica 2026.
 * 📍 **Local:** João Pessoa, Paraíba, Brasil.
-* 🥈 **Resultado:** **2º lugar — vice-campeonato nacional.** [Resultados da competição](https://robocupathome.github.io/robocup-home-redesign/results?id=bo2026).
+* 🥈 **Resultado:** **2º lugar — Vice-campeonato nacional (categoria novata).** [Resultados da competição](https://robocupathome.github.io/robocup-home-redesign/results?id=bo2026).
 
 📄 [Team Description Paper — Rosie | RoboCup Brazil 2026](https://drive.google.com/file/d/1hCOjBfVXrjtruYtipyfLZrwpiAQb95o5/view?usp=sharing)
 
