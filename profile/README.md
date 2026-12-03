@@ -28,7 +28,16 @@ Following our first participation in RoboCup@Home in 2025, the challenges we fac
 
 ## 🤖 UD-H1
 
-UD-H1 was the team’s first service-robot platform, integrating mobile-base mechanics, electronics and ROS 2 software for navigation, mapping and base control.
+<table>
+    <tr>
+        <td width="200" valign="middle">
+            <img src="assets/ud-h1-2025.webp" alt="UD-H1 at RoboCup Brazil 2025" width="180">
+        </td>
+        <td valign="middle">
+            UD-H1 was the team’s first service-robot platform, integrating mobile-base mechanics, electronics and ROS 2 software for navigation, mapping and base control.
+        </td>
+    </tr>
+</table>
 
 ### 🏠 2025 — RoboCup@Home
 
@@ -42,7 +51,16 @@ It represented UnipDroidians in its first RoboCup@Home participation, in the yea
 
 ## 🚀 ROSIE
 
-ROSIE is the team’s second-generation service robot. Its modular ROS 2 architecture integrates autonomous navigation, computer vision, voice interaction, intent handling, an animated face and manipulation with OpenArm-based arms and MoveIt. Development continues in the team’s private module repositories, while the competition version is preserved in a public archive.
+<table>
+    <tr>
+        <td width="200" valign="middle">
+            <img src="assets/rosie-2026.webp" alt="ROSIE at RoboCup Brazil 2026" width="180">
+        </td>
+        <td valign="middle">
+            ROSIE is the team’s second-generation service robot. Its modular ROS 2 architecture integrates autonomous navigation, computer vision, voice interaction, intent handling, an animated face and manipulation with OpenArm-based arms and MoveIt. Development continues in the team’s private module repositories, while the competition version is preserved in a public archive.
+        </td>
+    </tr>
+</table>
 
 ### 🏠 2026 — RoboCup@Home
 
@@ -151,7 +169,16 @@ Após nossa primeira participação na RoboCup@Home, em 2025, os desafios enfren
 
 ## 🤖 UD-H1
 
-O UD-H1 foi a primeira plataforma de robótica de serviço da equipe, integrando a mecânica da base móvel, eletrônica e software ROS 2 para navegação, mapeamento e controle da base.
+<table>
+    <tr>
+        <td width="200" valign="middle">
+            <img src="assets/ud-h1-2025.webp" alt="UD-H1 na RoboCup Brasil 2025" width="180">
+        </td>
+        <td valign="middle">
+            O UD-H1 foi a primeira plataforma de robótica de serviço da equipe, integrando a mecânica da base móvel, eletrônica e software ROS 2 para navegação, mapeamento e controle da base.
+        </td>
+    </tr>
+</table>
 
 ### 🏠 2025 — RoboCup@Home
 
@@ -165,7 +192,16 @@ Representou a UnipDroidians em sua primeira participação na RoboCup@Home, no a
 
 ## 🚀 ROSIE
 
-A ROSIE é o robô de serviço de segunda geração da equipe. Sua arquitetura modular em ROS 2 integra navegação autônoma, visão computacional, interação por voz, interpretação de pedidos, face animada e manipulação com braços baseados no OpenArm e MoveIt. O desenvolvimento continua nos repositórios privados dos módulos, enquanto a versão da competição é preservada em um acervo público.
+<table>
+    <tr>
+        <td width="200" valign="middle">
+            <img src="assets/rosie-2026.webp" alt="ROSIE na RoboCup Brasil 2026" width="180">
+        </td>
+        <td valign="middle">
+            A ROSIE é o robô de serviço de segunda geração da equipe. Sua arquitetura modular em ROS 2 integra navegação autônoma, visão computacional, interação por voz, interpretação de pedidos, face animada e manipulação com braços baseados no OpenArm e MoveIt. O desenvolvimento continua nos repositórios privados dos módulos, enquanto a versão da competição é preservada em um acervo público.
+        </td>
+    </tr>
+</table>
 
 ### 🏠 2026 — RoboCup@Home
 
