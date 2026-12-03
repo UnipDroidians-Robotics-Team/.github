@@ -24,40 +24,29 @@ Our goal is to provide technical, scientific, and personal development through p
 | 🧠 Artificial Intelligence and Computer Vision | AI applications, visual recognition, and image processing.                                     |
 | 📚 Technical and Scientific Documentation      | Production of records, guides, reports, and supporting materials for team projects.            |
 
-## Featured Projects
+## Robots and Competition History
 
-### 🤖 UD-H1
+### 🤖 2025 — UD-H1
 
-UD-H1 was the team’s first service-robot platform, integrating mobile-base mechanics, electronics and ROS 2 software. It represented UnipDroidians in RoboCup@Home at the 2025 Brazilian Robotics Competition, in Vitória, Espírito Santo. The robot did not pass the safety inspection at that edition.
+UD-H1 was the team’s first service-robot platform, integrating mobile-base mechanics, electronics and ROS 2 software for navigation, mapping and base control. It represented UnipDroidians in its first RoboCup@Home participation, in the year the team was founded.
+
+* 🏠 **Competition:** RoboCup@Home / RoboCup Brazil Open — Brazilian Robotics Competition (CBR).
+* 📍 **Location:** Vitória, Espírito Santo, Brazil. [Event information](https://www.robocup.org/events/65).
+* **Result:** The robot did not pass the safety inspection.
 
 📄 [Team Description Paper — UD-H1 | RoboCup Brazil 2025](https://drive.google.com/file/d/11ww-wr2phNZS1RJlTfM-87s0MKFhapgI/view?usp=sharing)
 
-### 🚀 Rosie
+### 🚀 2026 — ROSIE
 
-ROSIE is the team’s second-generation service robot, with a modular ROS 2 architecture integrating autonomous navigation, computer vision, voice interaction, an animated face and manipulation with OpenArm-based arms. It represented UnipDroidians in RoboCup@Home in João Pessoa, Paraíba, in 2026, achieving **2nd place — national runner-up**. Development continues in the team’s private module repositories, while the competition version is preserved in a public archive.
+ROSIE is the team’s second-generation service robot. Its modular ROS 2 architecture integrates autonomous navigation, computer vision, voice interaction, intent handling, an animated face and manipulation with OpenArm-based arms and MoveIt. Development continues in the team’s private module repositories, while the competition version is preserved in a public archive.
+
+* 🏠 **Competition:** RoboCup@Home / CBR Petrobras — Robótica 2026.
+* 📍 **Location:** João Pessoa, Paraíba, Brazil.
+* 🥈 **Result:** **2nd place — national runner-up.** [Competition results](https://robocupathome.github.io/robocup-home-redesign/results?id=bo2026).
 
 📄 [Team Description Paper — Rosie | RoboCup Brazil 2026](https://drive.google.com/file/d/1hCOjBfVXrjtruYtipyfLZrwpiAQb95o5/view?usp=sharing)
 
-## Associated Projects
-
-| Project | Description |
-| --- | --- |
-| 🚚 Mobile Robotics | Navigation, mapping and base control for the team's service robots. |
-| 🤝 Human-Robot Interaction | Speech, intent handling and animated-face integration for ROSIE. |
-| 🦾 Robotic Manipulation | Arm control, MoveIt configuration and manipulation interfaces for ROSIE. |
-
-## Competitions and Participation
-
-* 🏠 **2025 — RoboCup@Home / RoboCup Brazil Open:** UD-H1, Vitória, Espírito Santo. [Event information](https://www.robocup.org/events/65).
-* 🏠 **2026 — RoboCup@Home / CBR Petrobras:** ROSIE, João Pessoa, Paraíba. [Competition results](https://robocupathome.github.io/robocup-home-redesign/results?id=bo2026).
-
-## Milestones and Results
-
-* 🗓️ **2025:** UnipDroidians founded at Universidade Paulista.
-* 🤖 **2025:** First RoboCup@Home participation with UD-H1; the robot did not pass the safety inspection.
-* 🥈 **2026:** National runner-up in RoboCup@Home with ROSIE, in João Pessoa.
-* 📄 **Technical documentation:** Team Description Papers for UD-H1 (2025) and ROSIE (2026), linked above.
-* 📦 **Public archive:** [RoboCup2026-ROSIE](https://github.com/UnipDroidians-Robotics-Team/RoboCup2026-ROSIE), preserving the eight modules of the competition version.
+📦 [Competition archive — RoboCup2026-ROSIE](https://github.com/UnipDroidians-Robotics-Team/RoboCup2026-ROSIE), preserving the eight modules of the competition version.
 
 ## Technologies
 
@@ -151,40 +140,29 @@ Nosso objetivo é proporcionar formação técnica, científica e humana por mei
 | 🧠 Inteligência Artificial e Visão Computacional | Aplicações de IA, reconhecimento visual e processamento de imagens.                                        |
 | 📚 Documentação Técnica e Científica             | Produção de registros, guias, relatórios e materiais de apoio para os projetos da equipe.                  |
 
-## Projetos em destaque
+## Robôs e histórico de competições
 
-### 🤖 UD-H1
+### 🤖 2025 — UD-H1
 
-O UD-H1 foi a primeira plataforma de robótica de serviço da equipe, integrando a mecânica da base móvel, eletrônica e software ROS 2. Representou a UnipDroidians na RoboCup@Home da Competição Brasileira de Robótica de 2025, em Vitória, Espírito Santo. Nessa edição, o robô não passou na inspeção de segurança.
+O UD-H1 foi a primeira plataforma de robótica de serviço da equipe, integrando a mecânica da base móvel, eletrônica e software ROS 2 para navegação, mapeamento e controle da base. Representou a UnipDroidians em sua primeira participação na RoboCup@Home, no ano de fundação da equipe.
+
+* 🏠 **Competição:** RoboCup@Home / RoboCup Brazil Open — Competição Brasileira de Robótica (CBR).
+* 📍 **Local:** Vitória, Espírito Santo, Brasil. [Informações do evento](https://www.robocup.org/events/65).
+* **Resultado:** O robô não passou na inspeção de segurança.
 
 📄 [Team Description Paper — UD-H1 | RoboCup Brazil 2025](https://drive.google.com/file/d/11ww-wr2phNZS1RJlTfM-87s0MKFhapgI/view?usp=sharing)
 
-### 🚀 Rosie
+### 🚀 2026 — ROSIE
 
-A ROSIE é o robô de serviço de segunda geração da equipe, com arquitetura modular em ROS 2 que integra navegação autônoma, visão computacional, interação por voz, face animada e manipulação com braços baseados no OpenArm. Representou a UnipDroidians na RoboCup@Home em João Pessoa, Paraíba, em 2026, conquistando o **2º lugar — vice-campeonato nacional**. O desenvolvimento continua nos repositórios privados dos módulos, enquanto a versão da competição é preservada em um acervo público.
+A ROSIE é o robô de serviço de segunda geração da equipe. Sua arquitetura modular em ROS 2 integra navegação autônoma, visão computacional, interação por voz, interpretação de pedidos, face animada e manipulação com braços baseados no OpenArm e MoveIt. O desenvolvimento continua nos repositórios privados dos módulos, enquanto a versão da competição é preservada em um acervo público.
+
+* 🏠 **Competição:** RoboCup@Home / CBR Petrobras — Robótica 2026.
+* 📍 **Local:** João Pessoa, Paraíba, Brasil.
+* 🥈 **Resultado:** **2º lugar — vice-campeonato nacional.** [Resultados da competição](https://robocupathome.github.io/robocup-home-redesign/results?id=bo2026).
 
 📄 [Team Description Paper — Rosie | RoboCup Brazil 2026](https://drive.google.com/file/d/1hCOjBfVXrjtruYtipyfLZrwpiAQb95o5/view?usp=sharing)
 
-## Projetos associados
-
-| Projeto | Descrição |
-| --- | --- |
-| 🚚 Robótica Móvel | Navegação, mapeamento e controle da base dos robôs de serviço da equipe. |
-| 🤝 Interação Humano-Robô | Voz, interpretação de pedidos e integração da face animada da ROSIE. |
-| 🦾 Manipulação Robótica | Controle dos braços, configuração MoveIt e interfaces de manipulação da ROSIE. |
-
-## Competições e participações
-
-* 🏠 **2025 — RoboCup@Home / RoboCup Brazil Open:** UD-H1, Vitória, Espírito Santo. [Informações do evento](https://www.robocup.org/events/65).
-* 🏠 **2026 — RoboCup@Home / CBR Petrobras:** ROSIE, João Pessoa, Paraíba. [Resultados da competição](https://robocupathome.github.io/robocup-home-redesign/results?id=bo2026).
-
-## Marcos e resultados
-
-* 🗓️ **2025:** Fundação da UnipDroidians na Universidade Paulista.
-* 🤖 **2025:** Primeira participação na RoboCup@Home com o UD-H1; o robô não passou na inspeção de segurança.
-* 🥈 **2026:** Vice-campeonato nacional na RoboCup@Home com a ROSIE, em João Pessoa.
-* 📄 **Documentação técnica:** Team Description Papers do UD-H1 (2025) e da ROSIE (2026), disponíveis acima.
-* 📦 **Acervo público:** [RoboCup2026-ROSIE](https://github.com/UnipDroidians-Robotics-Team/RoboCup2026-ROSIE), preservando os oito módulos da versão da competição.
+📦 [Acervo da competição — RoboCup2026-ROSIE](https://github.com/UnipDroidians-Robotics-Team/RoboCup2026-ROSIE), preservando os oito módulos da versão da competição.
 
 ## Tecnologias utilizadas
 
