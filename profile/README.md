@@ -48,7 +48,8 @@ ROSIE is the team’s second-generation service robot. Its modular ROS 2 archite
 
 * 🏠 **Competition:** RoboCup@Home / CBR Petrobras — Robótica 2026.
 * 📍 **Location:** João Pessoa, Paraíba, Brazil.
-* 🥈 **Result:** **2nd place — national runner-up (novice category).** [Competition results](https://robocupathome.github.io/robocup-home-redesign/results?id=bo2026).
+* 🥈 **Result:** **2nd place — national runner-up.** [Competition results](https://robocupathome.github.io/robocup-home-redesign/results?id=bo2026).
+* 📜 **Recognition:** Certificate for **Best Rookie Team**.
 
 📄 [Team Description Paper — Rosie | RoboCup Brazil 2026](https://drive.google.com/file/d/1hCOjBfVXrjtruYtipyfLZrwpiAQb95o5/view?usp=sharing)
 
@@ -170,7 +171,8 @@ A ROSIE é o robô de serviço de segunda geração da equipe. Sua arquitetura m
 
 * 🏠 **Competição:** RoboCup@Home / CBR Petrobras — Robótica 2026.
 * 📍 **Local:** João Pessoa, Paraíba, Brasil.
-* 🥈 **Resultado:** **2º lugar — Vice-campeonato nacional (categoria novata).** [Resultados da competição](https://robocupathome.github.io/robocup-home-redesign/results?id=bo2026).
+* 🥈 **Resultado:** **2º lugar — vice-campeonato nacional.** [Resultados da competição](https://robocupathome.github.io/robocup-home-redesign/results?id=bo2026).
+* 📜 **Reconhecimento:** Certificado de **Melhor Equipe Iniciante**.
 
 📄 [Team Description Paper — Rosie | RoboCup Brazil 2026](https://drive.google.com/file/d/1hCOjBfVXrjtruYtipyfLZrwpiAQb95o5/view?usp=sharing)
 
