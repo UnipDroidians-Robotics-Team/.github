@@ -24,13 +24,13 @@ Our goal is to provide technical, scientific, and personal development through p
 | 🧠 Artificial Intelligence and Computer Vision | AI applications, visual recognition, and image processing.                                     |
 | 📚 Technical and Scientific Documentation      | Production of records, guides, reports, and supporting materials for team projects.            |
 
-## Robots and Competition History
+## 🤖 UD-H1
 
-### 🤖 UD-H1
+UD-H1 was the team’s first service-robot platform, integrating mobile-base mechanics, electronics and ROS 2 software for navigation, mapping and base control.
 
-#### 2025
+### 🏠 2025 — RoboCup@Home
 
-UD-H1 was the team’s first service-robot platform, integrating mobile-base mechanics, electronics and ROS 2 software for navigation, mapping and base control. It represented UnipDroidians in its first RoboCup@Home participation, in the year the team was founded.
+It represented UnipDroidians in its first RoboCup@Home participation, in the year the team was founded.
 
 * 🏠 **Competition:** RoboCup@Home / RoboCup Brazil Open — Brazilian Robotics Competition (CBR).
 * 📍 **Location:** Vitória, Espírito Santo, Brazil. [Event information](https://www.robocup.org/events/65).
@@ -38,11 +38,11 @@ UD-H1 was the team’s first service-robot platform, integrating mobile-base mec
 
 📄 [Team Description Paper — UD-H1 | RoboCup Brazil 2025](https://drive.google.com/file/d/11ww-wr2phNZS1RJlTfM-87s0MKFhapgI/view?usp=sharing)
 
-### 🚀 ROSIE
-
-#### 2026
+## 🚀 ROSIE
 
 ROSIE is the team’s second-generation service robot. Its modular ROS 2 architecture integrates autonomous navigation, computer vision, voice interaction, intent handling, an animated face and manipulation with OpenArm-based arms and MoveIt. Development continues in the team’s private module repositories, while the competition version is preserved in a public archive.
+
+### 🏠 2026 — RoboCup@Home
 
 * 🏠 **Competition:** RoboCup@Home / CBR Petrobras — Robótica 2026.
 * 📍 **Location:** João Pessoa, Paraíba, Brazil.
@@ -144,13 +144,13 @@ Nosso objetivo é proporcionar formação técnica, científica e humana por mei
 | 🧠 Inteligência Artificial e Visão Computacional | Aplicações de IA, reconhecimento visual e processamento de imagens.                                        |
 | 📚 Documentação Técnica e Científica             | Produção de registros, guias, relatórios e materiais de apoio para os projetos da equipe.                  |
 
-## Robôs e histórico de competições
+## 🤖 UD-H1
 
-### 🤖 UD-H1
+O UD-H1 foi a primeira plataforma de robótica de serviço da equipe, integrando a mecânica da base móvel, eletrônica e software ROS 2 para navegação, mapeamento e controle da base.
 
-#### 2025
+### 🏠 2025 — RoboCup@Home
 
-O UD-H1 foi a primeira plataforma de robótica de serviço da equipe, integrando a mecânica da base móvel, eletrônica e software ROS 2 para navegação, mapeamento e controle da base. Representou a UnipDroidians em sua primeira participação na RoboCup@Home, no ano de fundação da equipe.
+Representou a UnipDroidians em sua primeira participação na RoboCup@Home, no ano de fundação da equipe.
 
 * 🏠 **Competição:** RoboCup@Home / RoboCup Brazil Open — Competição Brasileira de Robótica (CBR).
 * 📍 **Local:** Vitória, Espírito Santo, Brasil. [Informações do evento](https://www.robocup.org/events/65).
@@ -158,11 +158,11 @@ O UD-H1 foi a primeira plataforma de robótica de serviço da equipe, integrando
 
 📄 [Team Description Paper — UD-H1 | RoboCup Brazil 2025](https://drive.google.com/file/d/11ww-wr2phNZS1RJlTfM-87s0MKFhapgI/view?usp=sharing)
 
-### 🚀 ROSIE
-
-#### 2026
+## 🚀 ROSIE
 
 A ROSIE é o robô de serviço de segunda geração da equipe. Sua arquitetura modular em ROS 2 integra navegação autônoma, visão computacional, interação por voz, interpretação de pedidos, face animada e manipulação com braços baseados no OpenArm e MoveIt. O desenvolvimento continua nos repositórios privados dos módulos, enquanto a versão da competição é preservada em um acervo público.
+
+### 🏠 2026 — RoboCup@Home
 
 * 🏠 **Competição:** RoboCup@Home / CBR Petrobras — Robótica 2026.
 * 📍 **Local:** João Pessoa, Paraíba, Brasil.
