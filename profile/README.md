@@ -37,15 +37,15 @@ Following our first participation in RoboCup@Home in 2025, the challenges we fac
 
 ### Competition history
 
-#### 2025 — RoboCup@Home
+- **2025 — RoboCup@Home**
 
-It represented UnipDroidians in its first RoboCup@Home participation, in the year the team was founded.
+  It represented UnipDroidians in its first RoboCup@Home participation, in the year the team was founded.
 
-* 🏠 **Competition:** RoboCup@Home / RoboCup Brazil Open — Brazilian Robotics Competition (CBR).
-* 📍 **Location:** Vitória, Espírito Santo, Brazil. [Event information](https://www.robocup.org/events/65).
-* **Result:** The robot did not receive approval at the safety inspection stage.
+  * 🏠 **Competition:** RoboCup@Home / RoboCup Brazil Open — Brazilian Robotics Competition (CBR).
+  * 📍 **Location:** Vitória, Espírito Santo, Brazil. [Event information](https://www.robocup.org/events/65).
+  * **Result:** The robot did not receive approval at the safety inspection stage.
 
-📄 [Team Description Paper — UD-H1 | RoboCup Brazil 2025](https://drive.google.com/file/d/11ww-wr2phNZS1RJlTfM-87s0MKFhapgI/view?usp=sharing)
+  📄 [Team Description Paper — UD-H1 | RoboCup Brazil 2025](https://drive.google.com/file/d/11ww-wr2phNZS1RJlTfM-87s0MKFhapgI/view?usp=sharing)
 
 ## 🚀 ROSIE
 
@@ -58,16 +58,16 @@ It represented UnipDroidians in its first RoboCup@Home participation, in the yea
 
 ### Competition history
 
-#### 2026 — RoboCup@Home
+- **2026 — RoboCup@Home**
 
-* 🏠 **Competition:** RoboCup@Home / CBR Petrobras — Robótica 2026.
-* 📍 **Location:** João Pessoa, Paraíba, Brazil.
-* 🥈 **Result:** **2nd place — national runner-up.** [Competition results](https://robocupathome.github.io/robocup-home-redesign/results?id=bo2026).
-* 📜 **Recognition:** Certificate for **Best Rookie Team**.
+  * 🏠 **Competition:** RoboCup@Home / CBR Petrobras — Robótica 2026.
+  * 📍 **Location:** João Pessoa, Paraíba, Brazil.
+  * 🥈 **Result:** **2nd place — national runner-up.** [Competition results](https://robocupathome.github.io/robocup-home-redesign/results?id=bo2026).
+  * 📜 **Recognition:** Certificate for **Best Rookie Team**.
 
-📄 [Team Description Paper — Rosie | RoboCup Brazil 2026](https://drive.google.com/file/d/1hCOjBfVXrjtruYtipyfLZrwpiAQb95o5/view?usp=sharing)
+  📄 [Team Description Paper — Rosie | RoboCup Brazil 2026](https://drive.google.com/file/d/1hCOjBfVXrjtruYtipyfLZrwpiAQb95o5/view?usp=sharing)
 
-📦 [Competition archive — RoboCup2026-ROSIE](https://github.com/UnipDroidians-Robotics-Team/RoboCup2026-ROSIE), preserving the eight modules of the competition version.
+  📦 [Competition archive — RoboCup2026-ROSIE](https://github.com/UnipDroidians-Robotics-Team/RoboCup2026-ROSIE), preserving the eight modules of the competition version.
 
 ## Technologies
 
@@ -174,15 +174,15 @@ Após nossa primeira participação na RoboCup@Home, em 2025, os desafios enfren
 
 ### Histórico de participações
 
-#### 2025 — RoboCup@Home
+- **2025 — RoboCup@Home**
 
-Representou a UnipDroidians em sua primeira participação na RoboCup@Home, no ano de fundação da equipe.
+  Representou a UnipDroidians em sua primeira participação na RoboCup@Home, no ano de fundação da equipe.
 
-* 🏠 **Competição:** RoboCup@Home / RoboCup Brazil Open — Competição Brasileira de Robótica (CBR).
-* 📍 **Local:** Vitória, Espírito Santo, Brasil. [Informações do evento](https://www.robocup.org/events/65).
-* **Resultado:** O robô não obteve aprovação na etapa de inspeção de segurança.
+  * 🏠 **Competição:** RoboCup@Home / RoboCup Brazil Open — Competição Brasileira de Robótica (CBR).
+  * 📍 **Local:** Vitória, Espírito Santo, Brasil. [Informações do evento](https://www.robocup.org/events/65).
+  * **Resultado:** O robô não obteve aprovação na etapa de inspeção de segurança.
 
-📄 [Team Description Paper — UD-H1 | RoboCup Brazil 2025](https://drive.google.com/file/d/11ww-wr2phNZS1RJlTfM-87s0MKFhapgI/view?usp=sharing)
+  📄 [Team Description Paper — UD-H1 | RoboCup Brazil 2025](https://drive.google.com/file/d/11ww-wr2phNZS1RJlTfM-87s0MKFhapgI/view?usp=sharing)
 
 ## 🚀 ROSIE
 
@@ -195,16 +195,16 @@ Representou a UnipDroidians em sua primeira participação na RoboCup@Home, no a
 
 ### Histórico de participações
 
-#### 2026 — RoboCup@Home
+- **2026 — RoboCup@Home**
 
-* 🏠 **Competição:** RoboCup@Home / CBR Petrobras — Robótica 2026.
-* 📍 **Local:** João Pessoa, Paraíba, Brasil.
-* 🥈 **Resultado:** **2º lugar — vice-campeonato nacional.** [Resultados da competição](https://robocupathome.github.io/robocup-home-redesign/results?id=bo2026).
-* 📜 **Reconhecimento:** Certificado de **Melhor Equipe Iniciante**.
+  * 🏠 **Competição:** RoboCup@Home / CBR Petrobras — Robótica 2026.
+  * 📍 **Local:** João Pessoa, Paraíba, Brasil.
+  * 🥈 **Resultado:** **2º lugar — vice-campeonato nacional.** [Resultados da competição](https://robocupathome.github.io/robocup-home-redesign/results?id=bo2026).
+  * 📜 **Reconhecimento:** Certificado de **Melhor Equipe Iniciante**.
 
-📄 [Team Description Paper — Rosie | RoboCup Brazil 2026](https://drive.google.com/file/d/1hCOjBfVXrjtruYtipyfLZrwpiAQb95o5/view?usp=sharing)
+  📄 [Team Description Paper — Rosie | RoboCup Brazil 2026](https://drive.google.com/file/d/1hCOjBfVXrjtruYtipyfLZrwpiAQb95o5/view?usp=sharing)
 
-📦 [Acervo da competição — RoboCup2026-ROSIE](https://github.com/UnipDroidians-Robotics-Team/RoboCup2026-ROSIE), preservando os oito módulos da versão da competição.
+  📦 [Acervo da competição — RoboCup2026-ROSIE](https://github.com/UnipDroidians-Robotics-Team/RoboCup2026-ROSIE), preservando os oito módulos da versão da competição.
 
 ## Tecnologias utilizadas
 
