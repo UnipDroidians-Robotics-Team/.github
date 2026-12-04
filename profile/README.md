@@ -18,7 +18,7 @@ Following our first participation in RoboCup@Home in 2025, the challenges we fac
 | ---------------------------------------------- | ---------------------------------------------------------------------------------------------- |
 | 🤖 Mobile Robotics                             | Development of autonomous robots and intelligent navigation systems.                           |
 | 💻 Programming                                 | Software development, ROS 2, artificial intelligence, computer vision, and control algorithms. |
-| ⚡ Electronics                                  | Circuit design and integration of sensors, actuators, and communication systems.               |
+| ⚡ Electronics                                 | Circuit design and integration of sensors, actuators, and communication systems.               |
 | ⚙️ Mechanics                                   | Design and manufacturing of structures, mechanisms, and motion systems.                        |
 | 🏭 Automation                                  | Development of control and automation systems applied to robotics.                             |
 | 🔲 Embedded Systems                            | Applications using microcontrollers, embedded computers, and real-time systems.                |
@@ -40,10 +40,9 @@ Following our first participation in RoboCup@Home in 2025, the challenges we fac
 - **2025 — RoboCup@Home**
 
   It represented UnipDroidians in its first RoboCup@Home participation, in the year the team was founded.
-
-  * 🏠 **Competition:** RoboCup@Home / RoboCup Brazil Open — Brazilian Robotics Competition (CBR).
-  * 📍 **Location:** Vitória, Espírito Santo, Brazil. [Event information](https://www.robocup.org/events/65).
-  * **Result:** The robot did not receive approval at the safety inspection stage.
+  - 🏠 **Competition:** RoboCup@Home / RoboCup Brazil Open — Brazilian Robotics Competition (CBR).
+  - 📍 **Location:** Vitória, Espírito Santo, Brazil. [Event information](https://www.robocup.org/events/65).
+  - **Result:** The robot did not receive approval at the safety inspection stage.
 
   📄 [Team Description Paper — UD-H1 | RoboCup Brazil 2025](https://drive.google.com/file/d/11ww-wr2phNZS1RJlTfM-87s0MKFhapgI/view?usp=sharing)
 
@@ -59,11 +58,10 @@ Following our first participation in RoboCup@Home in 2025, the challenges we fac
 ### Competition history
 
 - **2026 — RoboCup@Home**
-
-  * 🏠 **Competition:** RoboCup@Home / CBR Petrobras — Robótica 2026.
-  * 📍 **Location:** João Pessoa, Paraíba, Brazil.
-  * 🥈 **Result:** **2nd place — national runner-up.** [Competition results](https://robocupathome.github.io/robocup-home-redesign/results?id=bo2026).
-  * 📜 **Recognition:** Certificate for **Best Rookie Team**.
+  - 🏠 **Competition:** RoboCup@Home / CBR Petrobras — Robótica 2026.
+  - 📍 **Location:** João Pessoa, Paraíba, Brazil.
+  - 🥈 **Result:** **2nd place — national runner-up.**.
+  - 📜 **Recognition:** Certificate for **Best Rookie Team**.
 
   📄 [Team Description Paper — Rosie | RoboCup Brazil 2026](https://drive.google.com/file/d/1hCOjBfVXrjtruYtipyfLZrwpiAQb95o5/view?usp=sharing)
 
@@ -71,16 +69,16 @@ Following our first participation in RoboCup@Home in 2025, the challenges we fac
 
 ## Technologies
 
-* Arduino
-* Python
-* C/C++
-* ROS 2
-* Git and GitHub
-* CAD
-* 3D printing
-* Embedded electronics
-* Sensors and actuators
-* Motor control
+- Arduino
+- Python
+- C/C++
+- ROS 2
+- Git and GitHub
+- CAD
+- 3D printing
+- Embedded electronics
+- Sensors and actuators
+- Motor control
 
 ## Repository Organization
 
@@ -155,7 +153,7 @@ Após nossa primeira participação na RoboCup@Home, em 2025, os desafios enfren
 | ------------------------------------------------ | ---------------------------------------------------------------------------------------------------------- |
 | 🤖 Robótica Móvel                                | Desenvolvimento de robôs autônomos e sistemas inteligentes de navegação.                                   |
 | 💻 Programação                                   | Desenvolvimento de software, ROS 2, inteligência artificial, visão computacional e algoritmos de controle. |
-| ⚡ Eletrônica                                     | Projeto de circuitos, integração de sensores, atuadores e sistemas de comunicação.                         |
+| ⚡ Eletrônica                                    | Projeto de circuitos, integração de sensores, atuadores e sistemas de comunicação.                         |
 | ⚙️ Mecânica                                      | Projeto e fabricação de estruturas, mecanismos e sistemas de movimentação.                                 |
 | 🏭 Automação                                     | Desenvolvimento de sistemas de controle e automação aplicados à robótica.                                  |
 | 🔲 Sistemas Embarcados                           | Aplicações utilizando microcontroladores, computadores embarcados e sistemas de tempo real.                |
@@ -177,10 +175,9 @@ Após nossa primeira participação na RoboCup@Home, em 2025, os desafios enfren
 - **2025 — RoboCup@Home**
 
   Representou a UnipDroidians em sua primeira participação na RoboCup@Home, no ano de fundação da equipe.
-
-  * 🏠 **Competição:** RoboCup@Home / RoboCup Brazil Open — Competição Brasileira de Robótica (CBR).
-  * 📍 **Local:** Vitória, Espírito Santo, Brasil. [Informações do evento](https://www.robocup.org/events/65).
-  * **Resultado:** O robô não obteve aprovação na etapa de inspeção de segurança.
+  - 🏠 **Competição:** RoboCup@Home / RoboCup Brazil Open — Competição Brasileira de Robótica (CBR).
+  - 📍 **Local:** Vitória, Espírito Santo, Brasil. [Informações do evento](https://www.robocup.org/events/65).
+  - **Resultado:** O robô não obteve aprovação na etapa de inspeção de segurança.
 
   📄 [Team Description Paper — UD-H1 | RoboCup Brazil 2025](https://drive.google.com/file/d/11ww-wr2phNZS1RJlTfM-87s0MKFhapgI/view?usp=sharing)
 
@@ -196,11 +193,10 @@ Após nossa primeira participação na RoboCup@Home, em 2025, os desafios enfren
 ### Histórico de participações
 
 - **2026 — RoboCup@Home**
-
-  * 🏠 **Competição:** RoboCup@Home / CBR Petrobras — Robótica 2026.
-  * 📍 **Local:** João Pessoa, Paraíba, Brasil.
-  * 🥈 **Resultado:** **2º lugar — vice-campeonato nacional.** [Resultados da competição](https://robocupathome.github.io/robocup-home-redesign/results?id=bo2026).
-  * 📜 **Reconhecimento:** Certificado de **Melhor Equipe Iniciante**.
+  - 🏠 **Competição:** RoboCup@Home / CBR Petrobras — Robótica 2026.
+  - 📍 **Local:** João Pessoa, Paraíba, Brasil.
+  - 🥈 **Resultado:** **2º lugar — vice-campeonato nacional.** [Resultados da competição](https://robocupathome.github.io/robocup-home-redesign/results?id=bo2026).
+  - 📜 **Reconhecimento:** Certificado de **Melhor Equipe Iniciante**.
 
   📄 [Team Description Paper — Rosie | RoboCup Brazil 2026](https://drive.google.com/file/d/1hCOjBfVXrjtruYtipyfLZrwpiAQb95o5/view?usp=sharing)
 
@@ -208,16 +204,16 @@ Após nossa primeira participação na RoboCup@Home, em 2025, os desafios enfren
 
 ## Tecnologias utilizadas
 
-* Arduino
-* Python
-* C/C++
-* ROS 2
-* Git e GitHub
-* CAD
-* Impressão 3D
-* Eletrônica embarcada
-* Sensores e atuadores
-* Controle de motores
+- Arduino
+- Python
+- C/C++
+- ROS 2
+- Git e GitHub
+- CAD
+- Impressão 3D
+- Eletrônica embarcada
+- Sensores e atuadores
+- Controle de motores
 
 ## Organização dos repositórios
 
